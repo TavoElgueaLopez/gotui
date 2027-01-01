@@ -1,12 +1,12 @@
 module github.com/metaspartan/gotui/v5
 
-go 1.24.0
+go 1.25.0
 
 require (
 	github.com/gdamore/tcell/v3 v3.0.5
 	github.com/mattn/go-runewidth v0.0.19
 	github.com/mitchellh/go-wordwrap v1.0.1
-	golang.org/x/image v0.34.0
+	golang.org/x/image v0.41.0
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 	github.com/rivo/uniseg v0.4.7 // indirect
 	golang.org/x/sys v0.39.0 // indirect
 	golang.org/x/term v0.38.0 // indirect
-	golang.org/x/text v0.32.0 // indirect
+	golang.org/x/text v0.37.0 // indirect
 )
